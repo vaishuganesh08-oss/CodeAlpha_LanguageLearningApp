@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn English - Tamil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌍 Learn English</h1>
+        <p>தமிழ் மூலம் ஆங்கிலம் கற்போம்</p>
+    </header>
+
+    <nav>
+        <button onclick="showSection('home')">Home</button>
+        <button onclick="showSection('vocabulary')">Vocabulary</button>
+        <button onclick="showSection('flashcards')">Flashcards</button>
+        <button onclick="showSection('quiz')">Quiz</button>
+        <button onclick="showSection('lessons')">Daily Lessons</button>
+<button onclick="showSection('progress')">My Progress</button>
+    </nav>
+
+    <main>
+
+        <section id="home" class="section">
+
+    <h2>🌍 Welcome to Learn English!</h2>
+
+    <p>தமிழ் மூலம் ஆங்கிலம் கற்போம்</p>
+
+    <p>Improve your English every day!</p>
+
+    <div class="dashboard">
+
+        <div class="stat-card">
+            <h3 id="totalWords">0</h3>
+            <p>Vocabulary Words</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="totalSentences">0</h3>
+            <p>English Sentences</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="completedLessons">0</h3>
+            <p>Completed Lessons</p>
+        </div>
+
+    </div>
+    <div class="streak-card">
+    <h2>🔥 Daily Learning Streak</h2>
+    <h3><span id="streakCount">0</span> Days</h3>
+    <p>Keep learning English every day!</p>
+
+    <button onclick="recordLearning()">
+        Complete Today's Learning
+    </button>
+</div>
+
+    <h3>Keep Learning Every Day! 🚀</h3>
+
+</section>
+            <h2>Welcome to Learn English!</h2>
+            <p>Learn new English words every day.</p>
+            <p>தினமும் புதிய ஆங்கில வார்த்தைகளைக் கற்போம்!</p>
+        </section>
+
+        <section id="vocabulary" class="section hidden">
+            <h2>📚 English Vocabulary</h2>
+            <input
+    type="text"
+    id="searchWord"
+    placeholder="Search English words..."
+>
+            <div id="wordList"></div>
+        </section>
+
+        <section id="flashcards" class="section hidden">
+            <h2>🃏 Flashcards</h2>
+            <div class="card" onclick="revealMeaning()">
+                <h2 id="flashWord">Apple</h2>
+                <p id="flashMeaning">Click to see meaning</p>
+            </div>
+            <button onclick="nextFlashcard()">Next Word</button>
+        </section>
+
+        <section id="quiz" class="section hidden">
+            <h2>📝 English Quiz</h2>
+            <p id="question">What is the Tamil meaning of Apple?</p>
+            <div id="answers"></div>
+            <p id="result"></p>
+        </section>
+        <section id="lessons" class="section hidden">
+
+    <h2>📖 Daily English Sentences</h2>
+
+    <p>Learn everyday English sentences with Tamil meanings.</p>
+
+    
+<select id="categoryFilter" onchange="displaySentences()">
+    <option value="All">All Categories</option>
+    <option value="Greetings">Greetings</option>
+    <option value="Education">Education</option>
+    <option value="Family">Family</option>
+    <option value="Travel">Travel</option>
+    <option value="Daily Conversation">Daily Conversation</option>
+</select>
+
+<div id="sentenceList"></div>
+</section>
+    <h2>📖 Daily English Lessons</h2>
+
+    <h3>Lesson 1: Daily Conversations</h3>
+
+    <p>Hello - வணக்கம்</p>
+    <p>How are you? - நீங்கள் எப்படி இருக்கிறீர்கள்?</p>
+    <p>Thank you - நன்றி</p>
+    <p>Good morning - காலை வணக்கம்</p>
+    <p>See you again - மீண்டும் சந்திப்போம்</p>
+
+    <button onclick="speakWord('Hello')">
+        🔊 Listen to Hello
+    </button>
+</section>
+
+<section id="progress" class="section hidden">
+    <h2>🏆 My Learning Progress</h2>
+
+    <p>Words Learned: <span id="learnedCount">0</span></p>
+
+    <p>Quiz Score: <span id="savedScore">0</span></p>
+
+    <p>Keep Learning Every Day!</p>
+</section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for English Learners</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
